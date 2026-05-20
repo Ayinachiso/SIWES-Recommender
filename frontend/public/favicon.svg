@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!--
+    SIWES Recommender favicon.
+    Mirrors the brand mark used in the app header: a terracotta accent dot
+    inside a soft cream halo, with a Playfair-style serif "S" monogram
+    knocked out in cream so the favicon reads at small and large sizes.
+  -->
+  <defs>
+    <radialGradient id="halo" cx="32" cy="30" r="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbf8f1"/>
+      <stop offset="1" stop-color="#f5e6da"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft cream halo ring -->
+  <circle cx="32" cy="32" r="30" fill="url(#halo)"/>
+  <!-- Terracotta accent disc -->
+  <circle cx="32" cy="32" r="22" fill="#b25b2f"/>
+  <!-- Subtle inner highlight to give the disc some depth -->
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#8a4220" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- "S" monogram, serif feel via Georgia/Playfair fallback chain -->
+  <text x="32" y="43.5"
+        text-anchor="middle"
+        font-family="'Playfair Display', 'Georgia', 'Times New Roman', serif"
+        font-size="32"
+        font-weight="700"
+        fill="#fbf8f1"
+        letter-spacing="-0.5">S</text>
+</svg>

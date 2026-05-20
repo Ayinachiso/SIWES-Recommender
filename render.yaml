@@ -1,0 +1,34 @@
+# Render uses this file to know how to build and start the backend.
+# Just push the repo to GitHub and point Render at it; it reads this file
+# and sets up the service the same way every time.
+
+services:
+  - type: web
+    name: siwes-recommender-backend
+    env: python
+    plan: free
+    pythonVersion: "3.11"
+
+    # Install Python dependencies during the build step.
+    buildCommand: pip install -r requirements.txt
+
+    # Start the FastAPI app. Render passes the public port in $PORT and
+    # expects us to bind to 0.0.0.0 so the world can reach the container.
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+    # Health check so Render knows the app is alive.
+    healthCheckPath: /
+
+    # Environment variables we need to set in the Render dashboard:
+    #   DATABASE_URL                 from Neon (postgres connection string)
+    #   JWT_SECRET_KEY               any long random string
+    #   FRONTEND_ORIGIN              the Vercel URL of the frontend
+    #
+    # The non-secret defaults below are committed for convenience.
+    envVars:
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "43200"
+      - key: RECOMMENDATION_MODEL_PATH
+        value: app/ml/recommendation_random_forest.pkl

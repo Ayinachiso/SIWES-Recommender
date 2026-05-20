@@ -1,0 +1,77 @@
+department_name,industry_name,relevance_weight
+Architecture,Architecture,1.0
+Architecture,Construction,0.7
+Architecture,Real Estate,0.5
+Building Technology,Construction,1.0
+Building Technology,Real Estate,0.7
+Building Technology,Architecture,0.5
+Estate Management,Real Estate,1.0
+Estate Management,Construction,0.7
+Estate Management,Banking,0.5
+Biological Sciences,Pharmaceuticals,1.0
+Biological Sciences,Research / Laboratory,1.0
+Biological Sciences,Healthcare,0.7
+Biological Sciences,Agriculture,0.5
+Biochemistry,Pharmaceuticals,1.0
+Biochemistry,Research / Laboratory,1.0
+Biochemistry,Healthcare,0.7
+Biochemistry,Manufacturing,0.5
+Industrial Chemistry,Pharmaceuticals,1.0
+Industrial Chemistry,Manufacturing,1.0
+Industrial Chemistry,Chemical,1.0
+Industrial Chemistry,Research / Laboratory,0.7
+Industrial Chemistry,Oil & Gas,0.5
+Industrial Physics,Telecom,0.7
+Industrial Physics,Energy/Power,0.7
+Industrial Physics,Oil & Gas,0.7
+Industrial Physics,Research / Laboratory,0.7
+Industrial Physics,Manufacturing,0.5
+Industrial Mathematics,Banking,1.0
+Industrial Mathematics,Insurance,0.7
+Industrial Mathematics,Consulting,0.7
+Industrial Mathematics,Software / IT,0.7
+Industrial Mathematics,Government / Public Sector,0.5
+Computer Science,Software / IT,1.0
+Computer Science,Banking,0.7
+Computer Science,Telecom,0.5
+Computer Science,Consulting,0.5
+Computer Science,Education,0.5
+Computer Science,Media,0.3
+Management Information System,Banking,1.0
+Management Information System,Consulting,1.0
+Management Information System,Software / IT,0.7
+Management Information System,Insurance,0.7
+Management Information System,Logistics,0.5
+Management Information System,Government / Public Sector,0.5
+Chemical Engineering,Oil & Gas,1.0
+Chemical Engineering,Manufacturing,1.0
+Chemical Engineering,Chemical,1.0
+Chemical Engineering,Pharmaceuticals,0.7
+Chemical Engineering,Energy/Power,0.5
+Civil Engineering,Construction,1.0
+Civil Engineering,Real Estate,0.7
+Civil Engineering,Government / Public Sector,0.5
+Civil Engineering,Oil & Gas,0.3
+Electrical and Electronics Engineering,Energy/Power,1.0
+Electrical and Electronics Engineering,Telecom,1.0
+Electrical and Electronics Engineering,Manufacturing,0.7
+Electrical and Electronics Engineering,Oil & Gas,0.7
+Electrical and Electronics Engineering,Construction,0.5
+Information and Communication Engineering,Telecom,1.0
+Information and Communication Engineering,Software / IT,0.7
+Information and Communication Engineering,Banking,0.5
+Information and Communication Engineering,Media,0.3
+Computer Engineering,Software / IT,1.0
+Computer Engineering,Telecom,1.0
+Computer Engineering,Manufacturing,0.5
+Computer Engineering,Energy/Power,0.5
+Computer Engineering,Banking,0.5
+Mechanical Engineering,Manufacturing,1.0
+Mechanical Engineering,Oil & Gas,1.0
+Mechanical Engineering,Automobile,1.0
+Mechanical Engineering,Aviation,0.7
+Mechanical Engineering,Energy/Power,0.7
+Mechanical Engineering,Construction,0.5
+Petroleum Engineering,Oil & Gas,1.0
+Petroleum Engineering,Chemical,0.5
+Petroleum Engineering,Energy/Power,0.5

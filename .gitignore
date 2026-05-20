@@ -1,0 +1,106 @@
+# =============================================================================
+# .gitignore — SIWES Internship Recommendation System
+# =============================================================================
+# This file keeps build artefacts, secrets, and platform clutter out of git.
+# Anything genuinely unique to the project (source, CSVs, docs, configs) is
+# tracked; everything that can be regenerated locally is not.
+# =============================================================================
+
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments. We standardise on ".venv" in the repo root, but ignore
+# the common alternatives so a teammate using a different name does not leak it
+# into the repo.
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test + coverage artefacts (we run a smoke test, not a coverage suite — yet)
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+
+
+# --- Node / Vite / React -----------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.parcel-cache/
+frontend/coverage/
+
+# npm / yarn / pnpm debug + meta logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.yarnrc.yml
+
+
+# --- Trained model artefacts -------------------------------------------------
+# We commit the trained model (and its metrics.json sidecar) so the deployed
+# backend has a working pickle on first boot without having to seed the
+# database and retrain during deploy. To regenerate locally run:
+#   python -m app.scripts.train_recommendation_model
+# (Lines below stay commented out so the .pkl + metrics.json are tracked.)
+# app/ml/*.pkl
+# app/ml/*.joblib
+# app/ml/metrics.json
+
+
+# --- Environment + secrets ---------------------------------------------------
+# Track .env.example as a template; never commit the real .env.
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+
+# --- IDE / editor state ------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
+# --- Logs and local scratch --------------------------------------------------
+*.log
+logs/
+tmp/
+scratch/
+
+
+# --- Database dumps ---------------------------------------------------------
+# Postgres lives on the local machine, not in the repo.
+*.sql.gz
+*.dump
+*.bak
+
+
+# --- GitHub Copilot scaffolding ---------------------------------------------
+# We had a stale copilot-instructions.md from the VS Code project wizard; we do
+# not want it re-added accidentally.
+.github/copilot-instructions.md

@@ -1,0 +1,52 @@
+{
+  "chosen_model": "random_forest",
+  "trained_at": "2026-05-20T16:46:26.826318+00:00",
+  "samples_total": 1000,
+  "samples_dropped_unresolved_company": 0,
+  "class_distribution": {
+    "1": 543,
+    "0": 457
+  },
+  "random_forest": {
+    "accuracy": 0.73,
+    "precision": 0.7350427350427351,
+    "recall": 0.7889908256880734,
+    "f1": 0.7610619469026548,
+    "roc_auc": 0.7325839298316362,
+    "cv_f1_mean": 0.7351066459901106,
+    "cv_f1_std": 0.03065587518291714,
+    "feature_importance": {
+      "similarity_score": 0.1916216075641195,
+      "skill_overlap": 0.10522493537549296,
+      "tool_overlap": 0.10044116314960666,
+      "free_text_match": 0.0,
+      "department_fit_score": 0.1507329894786,
+      "industry_score": 0.4519793044321809,
+      "location_score": 0.0,
+      "verified_company": 0.0,
+      "has_department_mapping": 0.0,
+      "has_city": 0.0
+    }
+  },
+  "logistic_regression": {
+    "accuracy": 0.69,
+    "precision": 0.7238095238095238,
+    "recall": 0.6972477064220184,
+    "f1": 0.7102803738317757,
+    "roc_auc": 0.706875693114225,
+    "cv_f1_mean": 0.7030350644430843,
+    "cv_f1_std": 0.016874221024559335,
+    "feature_importance": {
+      "similarity_score": 0.00019573035640926568,
+      "skill_overlap": -0.016139091455386875,
+      "tool_overlap": 0.05391645904437688,
+      "free_text_match": 0.0,
+      "department_fit_score": 0.10065210748769093,
+      "industry_score": 0.6085671484017562,
+      "location_score": 0.0,
+      "verified_company": 0.0,
+      "has_department_mapping": 0.0,
+      "has_city": 0.0
+    }
+  }
+}
