@@ -11,7 +11,7 @@ type HeadingLevel = 'display' | 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
 
 const PRESETS: Record<
   HeadingLevel,
-  { tag: keyof JSX.IntrinsicElements; size: number; weight: number; family: string; letter: string }
+  { tag: React.ElementType; size: number; weight: number; family: string; letter: string }
 > = {
   display: { tag: 'h1', size: theme.fontSize['3xl'], weight: theme.fontWeight.bold,    family: theme.fonts.heading, letter: theme.letterSpacing.tight },
   h1:      { tag: 'h1', size: theme.fontSize['2xl'], weight: theme.fontWeight.bold,    family: theme.fonts.heading, letter: theme.letterSpacing.tight },
@@ -36,7 +36,7 @@ export const Heading: React.FC<HeadingProps> = ({
   style,
 }) => {
   const preset = PRESETS[level]
-  const Tag = preset.tag as keyof JSX.IntrinsicElements
+  const Tag = preset.tag
   return (
     <Tag
       style={{
