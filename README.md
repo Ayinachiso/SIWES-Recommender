@@ -144,7 +144,7 @@ running.
   sign back in.
 - **`404 Student profile not found`**: create the profile first via the
   Profile page or `POST /students/profile`.
-- **`404 No candidate companies found`**: no active companies in the DB.
+- **`404 No candidate companies found`**: no active companies in the DB. 
   Re-run `python -m app.scripts.seed_data`.
 - **`403 Admin access required`**: the JWT doesn't carry the admin role.
   Promote the user (see above) and sign back in.
