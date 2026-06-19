@@ -20,6 +20,9 @@ class ModelMetrics(BaseModel):
     roc_auc: Optional[float] = None
     cv_f1_mean: Optional[float] = None
     cv_f1_std: Optional[float] = None
+    decision_threshold: Optional[float] = None
+    target_met: Optional[bool] = None
+    confusion_matrix: Dict[str, int] = {}
     feature_importance: Dict[str, float] = {}
 
 
@@ -30,6 +33,8 @@ class MLMetricsResponse(BaseModel):
     trained_at: str
     samples_total: int
     samples_dropped_unresolved_company: int
+    target_accuracy: Optional[float] = None
+    target_recall: Optional[float] = None
     class_distribution: Dict[str, int] = {}
     random_forest: ModelMetrics
     logistic_regression: ModelMetrics

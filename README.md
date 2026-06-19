@@ -1,14 +1,13 @@
 # SIWES Recommender
 
 A web-based internship recommendation system for Covenant University SIWES
-placements. Final-year project, College of Science and Technology.
+placements. 
 
 The system scores every active company against a student's profile using a
 hybrid formula (text similarity, machine learning probability, industry fit,
 location fit), ranks the matches, and explains why each one was picked.
 
-For academic content (formula derivation, evaluation metrics, methodology,
-defence answers) see `THESIS_NOTES.md`.
+
 
 ---
 
